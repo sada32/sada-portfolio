@@ -25,32 +25,32 @@ hamburger.addEventListener("click", () => {
 });
 
 window.addEventListener("click", (e) => {
-  if (e.target != hamburger && e.target != navMenu) {
+  if (!hamburger.contains(e.target) && !navMenu.contains(e.target)) {
     hamburger.classList.remove("hamburger-active");
     navMenu.classList.add("hidden");
   }
 });
 
 // Dark Mode Toggle
-const darkToggle = document.querySelector("#dark-toggle");
+const themeToggle = document.querySelector("#theme-toggle");
 const html = document.querySelector("html");
 
-darkToggle.addEventListener("click", () => {
-  if (darkToggle.checked) {
-    html.classList.add("dark");
-    localStorage.theme = "dark";
-  } else {
-    html.classList.remove("dark");
-    localStorage.theme = "light";
-  }
+themeToggle.addEventListener("click", () => {
+  const isDark = html.classList.toggle("dark");
+  localStorage.theme = isDark ? "dark" : "light";
 });
 
-if (
-  localStorage.theme === "dark" ||
-  (!("theme" in localStorage) &&
-    window.matchMedia("(prefers-color-scheme: dark)").matches)
-) {
-  darkToggle.checked = true;
-} else {
-  darkToggle.checked = false;
-}
+// Scroll Reveal
+const revealObserver = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  },
+  { threshold: 0.15, rootMargin: "0px 0px -60px 0px" }
+);
+
+document.querySelectorAll(".reveal").forEach((el) => revealObserver.observe(el));

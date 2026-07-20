@@ -7,16 +7,15 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-          href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
           rel="stylesheet"
   />
   <link
           rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
   />
-  <!-- <link href="dist/css/final.css" rel="stylesheet" /> -->
   <link href="dist/output.css" rel="stylesheet" />
-  <title>Portfolio</title>
+  <title>Sada — Frontend Developer</title>
   <script>
     if (
             localStorage.theme === "dark" ||
@@ -30,695 +29,611 @@
   </script>
 </head>
 
-<body>
+<body class="bg-white dark:bg-dark">
 <!-- Header Start -->
-<header class="fixed top-0 left-0 z-50 w-full border-b border-white/10 bg-dark/90 backdrop-blur-md">
+<header class="fixed inset-x-0 top-4 z-50 px-4">
   <div class="container mx-auto">
-    <div class="relative flex items-center justify-between py-4 px-4">
+    <div class="navbar-pill relative flex h-17.5 max-h-17.5 items-center justify-between rounded-full border border-dark/10 bg-white/95 px-6 shadow-lg backdrop-blur-md dark:border-white/10 dark:bg-dark/95">
 
-      <div class="animate__animated animate__bounceInLeft">
-        <a href="#" class="text-xl font-bold text-white tracking-widest">PORT<span class="text-primary">FOLIO</span></a>
+      <div class="animate__animated animate__bounceInLeft flex items-center gap-2">
+        <span class="block h-2.5 w-2.5 rounded-full bg-primary"></span>
+        <a href="#" class="text-lg font-bold tracking-widest text-dark dark:text-white">SADA</a>
       </div>
 
       <button id="hamburger" name="hamburger" type="button" class="block lg:hidden">
-        <span class="hamburger-line origin-top-left transition duration-300 ease-in-out w-[30px] h-[2px] my-2 block bg-white"></span>
-        <span class="hamburger-line transition duration-300 ease-in-out w-[30px] h-[2px] my-2 block bg-white"></span>
-        <span class="hamburger-line origin-bottom-left transition duration-300 ease-in-out w-[30px] h-[2px] my-2 block bg-white"></span>
+        <span class="hamburger-line origin-top-left transition duration-300 ease-in-out w-[30px] h-[2px] my-2 block bg-dark dark:bg-white"></span>
+        <span class="hamburger-line transition duration-300 ease-in-out w-[30px] h-[2px] my-2 block bg-dark dark:bg-white"></span>
+        <span class="hamburger-line origin-bottom-left transition duration-300 ease-in-out w-[30px] h-[2px] my-2 block bg-dark dark:bg-white"></span>
       </button>
 
       <nav id="nav-menu" class="hidden absolute right-5 top-full max-w-[250px] rounded-lg bg-white py-5 shadow-lg dark:bg-dark lg:static lg:block lg:max-w-full lg:rounded-none lg:bg-transparent lg:shadow-none">
         <ul class="lg:flex lg:flex-row lg:items-center">
           <li class="group">
-            <a href="#" class="nav-link mx-8 flex py-2 text-base text-dark lg:text-white/80 lg:hover:text-white lg:mx-4">Home</a>
+            <a href="#portfolio" class="nav-link mx-8 flex py-2 lg:py-1 text-sm text-dark lg:text-dark/70 lg:hover:text-dark lg:mx-4 dark:text-white dark:lg:text-white/70 dark:lg:hover:text-white">Projects</a>
           </li>
           <li class="group">
-            <a href="#experience" class="nav-link mx-8 flex py-2 text-base text-dark lg:text-white/80 lg:hover:text-white lg:mx-4">Experience</a>
+            <a href="#experience" class="nav-link mx-8 flex py-2 lg:py-1 text-sm text-dark lg:text-dark/70 lg:hover:text-dark lg:mx-4 dark:text-white dark:lg:text-white/70 dark:lg:hover:text-white">Experience</a>
           </li>
           <li class="group">
-            <a href="#portfolio" class="nav-link mx-8 flex py-2 text-base text-dark lg:text-white/80 lg:hover:text-white lg:mx-4">Portfolio</a>
+            <a href="#capabilities" class="nav-link mx-8 flex py-2 lg:py-1 text-sm text-dark lg:text-dark/70 lg:hover:text-dark lg:mx-4 dark:text-white dark:lg:text-white/70 dark:lg:hover:text-white">Capabilities</a>
           </li>
           <li class="group">
-            <a href="#skill" class="nav-link mx-8 flex py-2 text-base text-dark lg:text-white/80 lg:hover:text-white lg:mx-4">Skills</a>
+            <a href="#education" class="nav-link mx-8 flex py-2 lg:py-1 text-sm text-dark lg:text-dark/70 lg:hover:text-dark lg:mx-4 dark:text-white dark:lg:text-white/70 dark:lg:hover:text-white">Education</a>
+          </li>
+          <li class="group">
+            <a href="#footer" class="nav-link mx-8 flex py-2 lg:py-1 text-sm text-dark lg:text-dark/70 lg:hover:text-dark lg:mx-4 dark:text-white dark:lg:text-white/70 dark:lg:hover:text-white">Contact</a>
           </li>
         </ul>
       </nav>
+
+      <div class="hidden lg:flex items-center gap-3">
+        <a class="inline-flex items-center gap-2 rounded-full bg-primary px-4 py-1.5 text-sm font-semibold text-white shadow-lg shadow-primary/30 transition-all duration-200 hover:bg-transparent hover:text-primary border border-primary" href="dist/CV.pdf" target="_blank" rel="noopener">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-4 w-4"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+          Download CV
+        </a>
+        <button id="theme-toggle" type="button" class="icon-btn" title="Toggle theme" aria-label="Toggle theme">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-4 w-4 dark:hidden"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.36 6.36-.7-.7M6.34 6.34l-.7-.7m12.02 0-.7.7M6.34 17.66l-.7.7M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="hidden h-4 w-4 dark:block"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+        </button>
+      </div>
     </div>
   </div>
 </header>
+<!-- Header End -->
+
+<!-- Hero Section Start -->
 <section
         id="hero"
-        class="target-element flex h-screen items-center pt-36 pb-32 bg-white dark:bg-dark"
+        class="target-element pt-32 pb-16 bg-white dark:bg-dark"
 >
-  <div class="container flex items-start justify-between gap-3">
-    <div class="animate__animated animate__swing hidden w-full px-4 lg:block lg:w-1/4">
-      <div class="relative p-1 rounded-2xl bg-linear-to-br from-primary/40 to-transparent">
-        <img
-                src="dist/image/photo.png"
-                alt="profile"
-                class="w-full rounded-2xl"
-        />
-      </div>
-    </div>
-    <!-- About -->
-    <div class="w-full self-center pl-4 lg:w-3/4">
+  <div class="container flex flex-col items-center text-center px-4">
+    <span class="badge-open animate__animated animate__fadeInDown mb-6">
+      <span class="pulse-dot block h-1.5 w-1.5 rounded-full bg-emerald-500"></span>
+      Open to Work
+    </span>
 
-      <h1
-              class="animate__animated animate__bounceInLeft mb-5 text-base text-primary md:text-2xl"
-      >
-                <span
-                        class="mt-2 block text-4xl font-bold text-dark dark:text-white lg:text-6xl"
-                >Hi, I'm <span class="text-primary">Sada</span></span
-                >
-      </h1>
-      <h1
-              class="animate__animated animate__zoomInLeft mb-3 text-2xl font-medium text-primary lg:text-4xl"
-      >
-        <span>Frontend Developer</span>
-      </h1>
-      <p
-              class="animate__animated animate__lightSpeedInLeft mb-5 text-lg text-slate-600 dark:text-slate-300"
-      >
-        I’m a Frontend Developer with 6+ years of experience building fast and modern web apps.
-        <br />I mainly work with <b class="text-primary">React</b> and <b class="text-primary">Next.js</b>, turning designs into clean, responsive, and easy-to-use interfaces.
+    <h1 class="animate__animated animate__bounceInLeft mb-5 max-w-3xl font-bold text-dark dark:text-white">
+      <span class="block text-3xl lg:text-4xl">Hi, I'm Sada</span>
+      <span class="mt-1 block text-xl text-primary lg:text-2xl">Frontend Developer.</span>
+    </h1>
 
-        I enjoy crafting smooth user experiences, writing clean code, and making products that feel good to use. For me, it’s not just about making things work — it’s about making them feel right for users and valuable for businesses.
-      </p>
-      <div
-              class="animate__animated animate__rubberBand mb-5 flex items-center gap-3"
-      >
-        <a
-                href="https://www.linkedin.com/in/sada-sada-40446219a/"
-                target="_blank"
-                rel="noreferrer nofollow"
-                class="social-icon-link"
-                title="LinkedIn"
-        >
-          <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="w-5 h-5">
-            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-          </svg>
-        </a>
-        <a
-                href="https://www.instagram.com/sadaa29/"
-                target="_blank"
-                rel="noreferrer nofollow"
-                class="social-icon-link"
-                title="Instagram"
-        >
-          <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="w-5 h-5">
-            <path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/>
-          </svg>
-        </a>
-        <a
-                href="https://github.com/sada32"
-                target="_blank"
-                rel="noreferrer nofollow"
-                class="social-icon-link"
-                title="GitHub"
-        >
-          <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="w-5 h-5">
-            <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
-          </svg>
-        </a>
-      </div>
-      <a class="animate__animated animate__lightSpeedInLeft inline-block text-white mt-6 rounded-full px-7 py-3 cursor-pointer bg-primary border border-primary hover:bg-transparent hover:text-primary font-semibold text-sm transition-all duration-200 shadow-lg shadow-primary/30" href="dist/CV.pdf" download>
+    <p class="animate__animated animate__lightSpeedInLeft mb-3 max-w-2xl text-sm text-slate-600 dark:text-slate-300 lg:text-base">
+      Frontend Developer with 6+ years of experience building fast, modern web apps. I mainly work with <b class="text-primary">React</b> and <b class="text-primary">Next.js</b>, turning designs into clean, responsive, and easy-to-use interfaces.
+    </p>
+    <p class="animate__animated animate__lightSpeedInLeft mb-8 max-w-2xl text-sm text-slate-600 dark:text-slate-300 lg:text-base">
+      For me, it's not just about making something work — it's about making it feel right for users and valuable for the business.
+    </p>
+
+    <div class="animate__animated animate__rubberBand mb-8 flex flex-wrap items-center justify-center gap-3">
+      <a class="inline-block rounded-full bg-primary px-5 py-2 text-sm font-semibold text-white shadow-lg shadow-primary/30 border border-primary transition-all duration-200 hover:bg-transparent hover:text-primary" href="dist/CV.pdf" target="_blank" rel="noopener">
         Download CV
       </a>
+      <a class="inline-block rounded-full border border-dark/15 px-5 py-2 text-sm font-semibold text-dark transition-all duration-200 hover:border-primary hover:text-primary dark:border-white/20 dark:text-white" href="#portfolio">
+        View Project
+      </a>
+    </div>
+
+    <div class="animate__animated animate__fadeInUp mb-16 flex items-center justify-center gap-6 text-sm font-medium text-dark/70 dark:text-white/70">
+      <a href="https://www.linkedin.com/in/sada-sada-40446219a/" target="_blank" rel="noreferrer nofollow" class="inline-flex items-center gap-1 hover:text-primary transition-colors">LinkedIn <span aria-hidden="true" class="font-bold">↗</span></a>
+      <a href="https://www.instagram.com/sadaa29/" target="_blank" rel="noreferrer nofollow" class="inline-flex items-center gap-1 hover:text-primary transition-colors">Instagram <span aria-hidden="true" class="font-bold">↗</span></a>
+      <a href="https://github.com/sada32" target="_blank" rel="noreferrer nofollow" class="inline-flex items-center gap-1 hover:text-primary transition-colors">GitHub <span aria-hidden="true" class="font-bold">↗</span></a>
+    </div>
+  </div>
+
+  <div class="container px-4">
+    <div class="stat-row mx-auto max-w-4xl">
+      <div class="py-6 px-4 text-center sm:text-left reveal">
+        <div class="text-2xl font-bold text-dark dark:text-white">6+</div>
+        <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">Years of experience as a Frontend Developer</p>
+      </div>
+      <div class="py-6 px-4 text-center sm:text-left reveal">
+        <div class="text-2xl font-bold text-dark dark:text-white">15+</div>
+        <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">Products &amp; platforms built</p>
+      </div>
+      <div class="py-6 px-4 text-center sm:text-left reveal">
+        <div class="text-2xl font-bold text-dark dark:text-white">6</div>
+        <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">Companies &amp; institutions worked with</p>
+      </div>
     </div>
   </div>
 </section>
 <!-- Hero Section End -->
 
-<!-- Experience Section Start -->
-<section id="experience" class="bg-dark py-32">
-  <div class="mb-20 w-full px-4">
-    <div class="mx-w-xl mx-auto text-center">
-      <h2 class="section-title mb-4 text-3xl font-bold text-primary sm:text-4xl lg:text-5xl">
-        Job Experience
-      </h2>
-    </div>
-  </div>
-  <div class="container flex flex-col">
-    <div class="ml-2 text-white lg:ml-20 mb-10 relative border-l-2 border-primary/30 pl-6">
-      <span class="absolute -left-2.25 top-1 block h-4 w-4 rounded-full bg-primary border-2 border-dark"></span>
-      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-1">
-        <span>
-            <b class="text-primary">Fulltime Frontend Developer</b> at
-            <a
-                    href="https://www.surge.co.id/"
-                    target="_blank"
-                    rel="noreferrer"
-                    class="text-blue-400 hover:text-blue-300 transition-colors"
-            >Solusi Sinergi Digital, Tbk (SURGE)</a>
-        </span>
-        <span class="date-badge">Sep 2022 – Present</span>
-      </div>
-      <div class="mt-6 rounded-lg bg-slate-100 p-5 dark:bg-slate-800">
-        <span class="text-primary font-bold">About Company</span>
-        <p class="text-justify mb-4 text-base text-secondary dark:text-slate-300">
-          Solusi Sinergi Digital, Tbk (SURGE) is an Indonesian digital technology and telecommunications infrastructure company that provides affordable fiber optic internet and develops public Wi-Fi and digital ecosystem solutions to accelerate national digital inclusion.
-        </p>
-        <span class="text-primary mt-6 font-bold">Key Contributions</span>
-        <p class="text-justify text-base text-secondary dark:text-slate-300">
-          Built and developed in-house products including Lini Store, Lini Mitra, Kelola SaaS v2, Sobat Tani, and Kelola Tracking App using ReactJS. Improved and maintained Kelola WMS and Kelola SaaS v1 using AngularJS, focusing on bug fixing, refactoring, and system enhancements. Collaborated closely with UI/UX designers to translate designs into functional, responsive web applications.
-        </p>
-      </div>
-    </div>
-
-    <div class="ml-2 text-white lg:ml-20 mb-10 relative border-l-2 border-primary/30 pl-6">
-      <span class="absolute -left-2.25 top-1 block h-4 w-4 rounded-full bg-primary border-2 border-dark"></span>
-      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-1">
-        <span>
-            <b class="text-primary">Fulltime Frontend Developer</b> at PT Kipa Indonesia
-        </span>
-        <span class="date-badge">Jul 2020 – Aug 2022</span>
-      </div>
-      <div class="mt-6 rounded-lg bg-slate-100 p-5 dark:bg-slate-800">
-        <span class="text-primary font-bold">About Company</span>
-        <p class="text-justify mb-4 text-base text-secondary dark:text-slate-300">
-          PT Kipa Indonesia is a technology startup providing integrated Point of Sales (POS) and inventory management solutions designed to help MSMEs manage their business operations more efficiently through digital tools.
-        </p>
-        <span class="text-primary mt-6 font-bold">Key Contributions</span>
-        <p class="text-justify text-base text-secondary dark:text-slate-300">
-          Developed core platforms including Kipa POS, Kipa Superadmin, and Kipa Catalog using ReactJS. Successfully improved application performance and speed from previous versions to enhance user convenience. Responsible for conducting thorough code reviews and performing bug fixes to ensure system reliability.
-        </p>
-      </div>
-    </div>
-
-    <div class="ml-2 text-white lg:ml-20 mb-10 relative border-l-2 border-primary/30 pl-6">
-      <span class="absolute -left-2.25 top-1 block h-4 w-4 rounded-full bg-primary border-2 border-dark"></span>
-      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-1">
-        <span>
-            <b class="text-primary">Freelance Frontend Developer</b> at Indonesian National Police
-        </span>
-        <span class="date-badge">Jan 2022 – Mar 2022</span>
-      </div>
-      <div class="mt-6 rounded-lg bg-slate-100 p-5 dark:bg-slate-800">
-        <span class="text-primary font-bold">About Company</span>
-        <p class="text-justify mb-4 text-base text-secondary dark:text-slate-300">
-          The Indonesian National Police (POLRI) is the national law enforcement agency that utilizes digital assessment systems to manage recruitment and psychological evaluations for its members nationwide.
-        </p>
-        <span class="text-primary mt-6 font-bold">Key Contributions</span>
-        <p class="text-justify text-base text-secondary dark:text-slate-300">
-          Architected and designed a digital psychology test and administrative dashboard using NextJS. Developed new features based on dynamic client briefs and optimized the system to handle high-volume data traffic during testing periods while maintaining high performance.
-        </p>
-      </div>
-    </div>
-
-    <div class="ml-2 text-white lg:ml-20 mb-10 relative border-l-2 border-primary/30 pl-6">
-      <span class="absolute -left-2.25 top-1 block h-4 w-4 rounded-full bg-primary border-2 border-dark"></span>
-      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-1">
-        <span>
-            <b class="text-primary">Fulltime Frontend Developer</b> at
-            <a
-                    href="https://www.visionet.co.id/"
-                    target="_blank"
-                    rel="noreferrer"
-                    class="text-blue-400 hover:text-blue-300 transition-colors"
-            >PT Visionet Data International</a>
-        </span>
-        <span class="date-badge">Jun 2019 – Jun 2020</span>
-      </div>
-      <div class="mt-6 rounded-lg bg-slate-100 p-5 dark:bg-slate-800">
-        <span class="text-primary font-bold">About Company</span>
-        <p class="text-justify mb-4 text-base text-secondary dark:text-slate-300">
-          PT Visionet Data International is a premier IT managed services company in Indonesia, providing a wide range of technology solutions including digital transformation, infrastructure services, and application development for various industries.
-        </p>
-        <span class="text-primary mt-6 font-bold">Key Contributions</span>
-        <p class="text-justify text-base text-secondary dark:text-slate-300">
-          Developed new features for property management systems including Engine 3 Property, Infinity 8 Property, and Green Cocoland using AngularJS. Actively implemented SCRUM methodologies in the development lifecycle and provided technical guidance and training for new developers joining the team.
-        </p>
-      </div>
-    </div>
-
-    <div class="ml-2 text-white lg:ml-20 relative border-l-2 border-primary/30 pl-6">
-      <span class="absolute -left-2.25 top-1 block h-4 w-4 rounded-full bg-primary border-2 border-dark"></span>
-      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-1">
-        <span>
-            <b class="text-primary">Internship Web Developer & QA</b> at PT Aku Peduli Indonesia</span>
-        <span class="date-badge">Jul 2018 – Sep 2018</span>
-      </div>
-      <div class="mt-6 rounded-lg bg-slate-100 p-5 dark:bg-slate-800">
-        <span class="text-primary font-bold">About Company</span>
-        <p class="text-justify mb-4 text-base text-secondary dark:text-slate-300">
-          PT Aku Peduli Indonesia is a digital solution provider focusing on community-based applications and web-based platforms to support social and business ecosystems.
-        </p>
-        <span class="text-primary mt-6 font-bold">Key Contributions</span>
-        <p class="text-justify text-base text-secondary dark:text-slate-300">
-          Designed and built the REMA web profile using ReactJS. Collaborated closely with the QA Lead to conduct comprehensive application testing, ensuring system quality and learning to effectively manage technical requirements through direct client interaction.
-        </p>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- Experience Section end -->
-
 <!-- Portfolio Section Start -->
 <section
         id="portfolio"
-        class="target-element bg-slate-100 pt-36 pb-32 dark:bg-slate-800"
+        class="target-element bg-white pt-16 pb-24 dark:bg-dark"
 >
-  <div class="container">
-    <div class="w-full px-4">
-      <div class="mx-w-xl mx-auto mb-16 text-center">
-        <h2
-                class="section-title mb-4 text-3xl font-bold text-dark dark:text-white sm:text-4xl lg:text-5xl"
-        >
-          Portfolio
+  <div class="container px-4">
+    <div class="mb-10 reveal flex gap-4">
+      <span class="w-1 shrink-0 rounded-full bg-primary"></span>
+      <div>
+        <span class="eyebrow-label">Projects</span>
+        <h2 class="mt-1 text-2xl font-bold text-dark dark:text-white sm:text-3xl">
+          Featured Projects
         </h2>
       </div>
     </div>
 
-    <div class="mx-auto w-full columns-1 gap-5 md:columns-2 lg:container"
-    >
-        <div class="portfolio-card mb-4 rounded-lg bg-white p-5 shadow">
-          <img
-                  src="dist/project/kelola-saas-v2.png"
-                  alt="kalola-saas-v2"
-                  class="mb-5 w-full rounded-lg"
-          />
-          <h3 class="mb-3 text-2xl font-semibold text-dark">
-            Kelola SaaS v2
-          </h3>
-          <p class="text-justify text-base text-secondary">
-            Kelola is a digital solution for your business that provides ease
-            for users in all stages of business management from stores, products, orders, to fulfillment that supports
-            omni-channel features and collaborates with various online marketplaces and the best couriers.
-          </p>
-          <div class="mt-3">
-            <span>Link:  </span>
-            <a
-                    href="https://app-staging.saas.kelola.id"
-                    target="_blank"
-                    rel="noreferrer"
-                    class="text-primary"
-            >https://app-staging.saas.kelola.id/</a
-            >
-          </div>
-          <div class="mt-3 flex flex-wrap">
-            <span class="tech-badge">React</span><span class="tech-badge">UNO CSS</span><span class="tech-badge">TypeScript</span><span class="tech-badge">Vite</span><span class="tech-badge">React Suite</span>
-          </div>
-        </div>
+    <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
 
-        <div class="portfolio-card mb-4 rounded-lg bg-white p-5 shadow">
-          <img
-                  src="dist/project/linistore.png"
-                  alt="lini-store"
-                  class="mb-5 w-full rounded-lg"
-          />
-          <h3 class="mb-3 text-2xl font-semibold text-dark">
-            Lini Store
-          </h3>
-          <p class="text-justify text-base text-secondary">
-            Lini Store is a Social Commerce platform where you can not only shop, but also interact with
-            sellers. You can make group purchases to get cheaper prices, watch live sales
-            through LiniStore Live, and many other exciting things you can do on LiniStore.
-          </p>
-          <div class="mt-3">
-            <span>Link:  </span>
-            <a
-                    href="https://linistore.id"
-                    target="_blank"
-                    rel="noreferrer"
-                    class="text-primary"
-            >https://linistore.id/</a
-            >
-          </div>
-          <div class="mt-3 flex flex-wrap">
-            <span class="tech-badge">React</span><span class="tech-badge">Tailwind CSS</span><span class="tech-badge">TypeScript</span><span class="tech-badge">Vite</span><span class="tech-badge">Ant Design</span><span class="tech-badge">Jotai</span>
-          </div>
+      <!-- Kelola SaaS v2 -->
+      <div class="portfolio-card reveal rounded-2xl bg-[#FAF6F2] p-6 dark:bg-white/5">
+        <img src="dist/project/kelola-saas-v2.png" alt="Kelola SaaS v2" class="mb-4 aspect-video w-full rounded-xl object-cover" />
+        <h3 class="mb-3 text-lg font-semibold text-dark dark:text-white">Kelola SaaS v2</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-300">
+          An end-to-end digital business management solution — covering stores, products, orders, and omni-channel fulfillment connected to various marketplaces and couriers.
+        </p>
+        <div class="mt-4 flex flex-wrap">
+          <span class="tech-badge">React</span><span class="tech-badge">TypeScript</span><span class="tech-badge">Vite</span><span class="tech-badge">React Suite</span>
         </div>
-        <div class="portfolio-card mb-4 rounded-lg bg-white p-5 shadow">
-          <img
-                  src="dist/project/linimitra.png"
-                  alt="lini-mitra"
-                  class="mb-5 w-full rounded-lg"
-          />
-          <h3 class="mb-3 text-2xl font-semibold text-dark">
-            Lini Mitra
-          </h3>
-          <p class="text-justify text-base text-secondary">
-            Lini Mitra is a freelance canvasser application designed to simplify and optimize the canvassing workflow for freelance workers. The app helps canvassers manage leads, track daily activities,
-            and submit reports efficiently through a clean and user-friendly interface. Built with a mobile-first approach, the app delivers a seamless experience on smartphones, allowing canvassers to work efficiently while on the field.
-          </p>
-          <div class="mt-3">
-            <span>Link:  </span>
-            <a
-                    href="https://mitra.linistore.id"
-                    target="_blank"
-                    rel="noreferrer"
-                    class="text-primary"
-            >https://mitra.linistore.id/</a
-            >
-          </div>
+        <a href="https://app-staging.saas.kelola.id" target="_blank" rel="noreferrer" class="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline">
+          View project <span aria-hidden="true">↗</span>
+        </a>
+      </div>
 
-          <div class="mt-3 flex flex-wrap">
-            <span class="tech-badge">React Router</span><span class="tech-badge">Chakra UI</span><span class="tech-badge">TypeScript</span><span class="tech-badge">Vite</span><span class="tech-badge">PWA</span><span class="tech-badge">Capacitor</span>
-          </div>
+      <!-- Lini Store -->
+      <div class="portfolio-card reveal rounded-2xl bg-[#FAF6F2] p-6 dark:bg-white/5">
+        <img src="dist/project/linistore.png" alt="Lini Store" class="mb-4 aspect-video w-full rounded-xl object-cover" />
+        <h3 class="mb-3 text-lg font-semibold text-dark dark:text-white">Lini Store</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-300">
+          A social commerce platform — shop while interacting with sellers, join group buys, and watch live selling through LiniStore Live.
+        </p>
+        <div class="mt-4 flex flex-wrap">
+          <span class="tech-badge">React</span><span class="tech-badge">Tailwind CSS</span><span class="tech-badge">Ant Design</span><span class="tech-badge">Jotai</span>
         </div>
+        <a href="https://linistore.id" target="_blank" rel="noreferrer" class="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline">
+          View project <span aria-hidden="true">↗</span>
+        </a>
+      </div>
 
-        <div class="portfolio-card mb-4 rounded-lg bg-white p-5 shadow">
-          <h3 class="mb-3 text-2xl font-semibold text-dark">
-            Kelola Tracking App V1
-          </h3>
-          <p class="text-justify text-base text-secondary">
-            Kelola Tracking App V1 is a lightweight application for tracking goods delivery. Users can record the number of items received and upload delivery documents (surat jalan).
-            This app connects directly to Google Sheets via Google Apps Script.
-          </p>
-          <div class="mt-3">
-            <span>Link: </span>
-            <a
-                    href="https://track.kelola.id/"
-                    target="_blank"
-                    rel="noreferrer"
-                    class="text-primary"
-            >https://track.kelola.id</a
-            >
-          </div>
-          <div class="mt-3 flex flex-wrap">
-            <span class="tech-badge">React</span><span class="tech-badge">Tailwind CSS</span><span class="tech-badge">Chakra UI</span><span class="tech-badge">Vite</span><span class="tech-badge">App Script</span>
-          </div>
+      <!-- Lini Mitra -->
+      <div class="portfolio-card reveal rounded-2xl bg-[#FAF6F2] p-6 dark:bg-white/5">
+        <img src="dist/project/linimitra.png" alt="Lini Mitra" class="mb-4 aspect-video w-full rounded-xl object-cover" />
+        <h3 class="mb-3 text-lg font-semibold text-dark dark:text-white">Lini Mitra</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-300">
+          A freelance canvasser app that simplifies field workflows — manage leads, log daily activity, and submit reports from mobile.
+        </p>
+        <div class="mt-4 flex flex-wrap">
+          <span class="tech-badge">React Router</span><span class="tech-badge">Chakra UI</span><span class="tech-badge">PWA</span><span class="tech-badge">Capacitor</span>
         </div>
+        <a href="https://mitra.linistore.id" target="_blank" rel="noreferrer" class="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline">
+          View project <span aria-hidden="true">↗</span>
+        </a>
+      </div>
 
+      <!-- Sewasam Marketplace -->
+      <div class="portfolio-card reveal rounded-2xl bg-[#FAF6F2] p-6 dark:bg-white/5">
+        <img src="dist/project/sewasam-marketplace.jpg" alt="Sewasam Marketplace" class="mb-4 aspect-video w-full rounded-xl object-cover" />
+        <h3 class="mb-3 text-lg font-semibold text-dark dark:text-white">Sewasam Marketplace</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-300">
+          An online marketplace for renting goods — connecting owners and renters with a simple listing and transaction flow.
+        </p>
+        <div class="mt-4 flex flex-wrap">
+          <span class="tech-badge">Next.js</span><span class="tech-badge">shadcn/ui</span><span class="tech-badge">Tailwind CSS</span>
+        </div>
+      </div>
 
-        <div class="portfolio-card mb-4 rounded-lg bg-white p-5 shadow">
-          <h3 class="mb-3 text-2xl font-semibold text-dark">
-            Web Property & Sales System LIPPO HOMES
-          </h3>
-          <p class="text-justify text-base text-secondary">
-            This web application is designed to display and manage all data related to unit purchases. It allows users to view detailed purchase information and generate important documents required during the transaction process.
+      <!-- E-Mental -->
+      <div class="portfolio-card reveal rounded-2xl bg-[#FAF6F2] p-6 dark:bg-white/5">
+        <img src="dist/project/e-mental.png" alt="E-Mental" class="mb-4 aspect-video w-full rounded-xl object-cover" />
+        <h3 class="mb-3 text-lg font-semibold text-dark dark:text-white">E-Mental</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-300">
+          A psychological assessment app supporting mental health tests for police candidates — digitizing the evaluation process for greater efficiency and structure.
+        </p>
+        <div class="mt-4 flex flex-wrap">
+          <span class="tech-badge">React</span><span class="tech-badge">TypeScript</span><span class="tech-badge">Redux</span><span class="tech-badge">Bootstrap</span>
+        </div>
+      </div>
 
-            The platform also helps sales teams facilitate unit and cluster purchases by providing clear data visibility and streamlined document generation, making the sales process more efficient and well-organized.
-          </p>
-          <div class="mt-3 flex flex-wrap">
-            <span class="tech-badge">AngularJS</span>
-          </div>
+      <div class="portfolio-card reveal rounded-2xl bg-[#FAF6F2] p-6 dark:bg-white/5">
+        <img src="dist/project/tracking-app-v1.png" alt="Kelola Tracking App V1" class="mb-4 aspect-video w-full rounded-xl object-cover" />
+        <h3 class="mb-3 text-lg font-semibold text-dark dark:text-white">Kelola Tracking App V1</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-300">
+          A lightweight app for tracking goods delivery. Users can log the quantity of items received and upload delivery notes. Connects directly to Google Sheets via Google Apps Script.
+        </p>
+        <div class="mt-4 flex flex-wrap">
+          <span class="tech-badge">React</span><span class="tech-badge">Tailwind CSS</span><span class="tech-badge">Chakra UI</span><span class="tech-badge">Vite</span><span class="tech-badge">App Script</span>
         </div>
-        <div class="portfolio-card mb-4 rounded-lg bg-white p-5 shadow">
-          <img
-                  src="dist/project/sewasam-marketplace.jpg"
-                  alt="sewasam-matsanela"
-                  class="mb-5 w-full rounded-lg"
-          />
-          <h3 class="mb-3 text-2xl font-semibold text-dark">
-            Sewasam Marketplace
-          </h3>
-          <p class="text-justify text-base text-secondary">
-            Sewasam Marketplace is an online marketplace platform designed for renting goods. The platform connects owners and renters, enabling users to list items for rent, discover available products, and manage rental transactions in a simple and efficient way.
-          </p>
-          <div class="mt-3 flex flex-wrap">
-            <span class="tech-badge">Next.js</span><span class="tech-badge">shadcn/ui</span><span class="tech-badge">Tailwind CSS</span>
-          </div>
-        </div>
-        <div class="portfolio-card mb-4 rounded-lg bg-white p-5 shadow">
-          <img
-                  src="dist/project/sewasam-dashboard.png"
-                  alt="sewasam-dashboard"
-                  class="mb-5 w-full rounded-lg"
-          />
-          <h3 class="mb-3 text-2xl font-semibold text-dark">
-            Sewasam Dashboard
-          </h3>
-          <p class="text-justify text-base text-secondary">
-            Sewasam Marketplace is a dashboard application built to showcase the Sewasam platform, highlighting its features, pricing tiers, and overall services. It features an interactive layout designed to make user onboarding simple and clear.
-          </p>
-          <div class="mt-3 flex flex-wrap">
-            <span class="tech-badge">Next.js</span><span class="tech-badge">shadcn/ui</span><span class="tech-badge">Tailwind CSS</span>
-          </div>
-        </div>
-        <div class="portfolio-card mb-4 rounded-lg bg-white p-5 shadow">
-          <h3 class="mb-3 text-2xl font-semibold text-dark">
-            Sobat Tani App
-          </h3>
-          <p class="text-justify text-base text-secondary">
-            An application that helps farmers to meet their garden needs. Farmers can also consult
-            with argonomists to get the best harvest results.
-          </p>
-          <div class="mt-3 flex flex-wrap">
-            <span class="tech-badge">React Router</span><span class="tech-badge">Chakra UI</span><span class="tech-badge">TypeScript</span><span class="tech-badge">Vite</span><span class="tech-badge">PWA</span><span class="tech-badge">Capacitor</span>
-          </div>
-        </div>
-        <div class="portfolio-card mb-4 rounded-lg bg-white p-5 shadow">
-          <img
-                  src="dist/project/matsanela.png"
-                  alt="presensi-matsanela"
-                  class="mb-5 w-full rounded-lg"
-          />
-          <h3 class="mb-3 text-2xl font-semibold text-dark">
-            Presensi Matsanela MTs Negeri 1 Lamongan
-          </h3>
-          <p class="text-justify text-base text-secondary">
-            Presensi Matsanela is an attendance management system developed for MTs Negeri 1 Lamongan. It handles daily attendance using fingerprint hardware devices, as well as activity-based attendance through QR Code scanning. 
-          </p>
-          <div class="mt-3 flex flex-wrap">
-            <span class="tech-badge">React</span><span class="tech-badge">Ant Design</span><span class="tech-badge">Tailwind CSS</span><span class="tech-badge">Vite</span>
-          </div>
-        </div>
+        <a href="https://track.kelola.id/" target="_blank" rel="noreferrer" class="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline">
+          View project <span aria-hidden="true">↗</span>
+        </a>
+      </div>
 
-        <div class="portfolio-card mb-4 rounded-lg bg-white p-5 shadow">
-          <img
-                  src="dist/project/wms.png"
-                  alt="wms"
-                  class="mb-5 w-full rounded-lg"
-          />
-          <h3 class="mb-3 text-2xl font-semibold text-dark">
-            Kelola WMS
-          </h3>
-          <p class="text-justify text-base text-secondary">
-            Kelola Warehouse is an application that provides
-            order fulfillment and product management services and is
-            integrated with marketplaces. There are several features in this
-            application.
-          </p>
-          <div class="mt-3">
-            <span>Link:</span>
-            <a
-                    href="https://app.kelola.id"
-                    target="_blank"
-                    rel="noreferrer"
-                    class="text-primary"
-            >https://app.kelola.id</a
-            >
-          </div>
-          <div class="mt-3 flex flex-wrap">
-            <span class="tech-badge">Angular</span><span class="tech-badge">TypeScript</span><span class="tech-badge">Vite</span><span class="tech-badge">Material Design</span><span class="tech-badge">Tailwind CSS</span>
-          </div>
+      <div class="portfolio-card reveal rounded-2xl bg-[#FAF6F2] p-6 dark:bg-white/5">
+        <img src="dist/project/sewasam-dashboard.png" alt="Sewasam Dashboard" class="mb-4 aspect-video w-full rounded-xl object-cover" />
+        <h3 class="mb-3 text-lg font-semibold text-dark dark:text-white">Sewasam Dashboard</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-300">
+          A dashboard built to showcase the Sewasam platform, covering features, pricing plans, and services, with an interactive layout that simplifies user onboarding.
+        </p>
+        <div class="mt-4 flex flex-wrap">
+          <span class="tech-badge">Next.js</span><span class="tech-badge">shadcn/ui</span><span class="tech-badge">Tailwind CSS</span>
         </div>
-        <div class="portfolio-card mb-4 rounded-lg bg-white p-5 shadow">
-          <img
-                  src="dist/project/e-mental.png"
-                  alt="e-mental"
-                  class="mb-5 w-full rounded-lg"
-          />
-          <h3 class="mb-3 text-2xl font-semibold text-dark">
-            E-Mental
-          </h3>
-          <p class="text-justify text-base text-secondary">
-            E-Mental is a psychological assessment application designed to support
-            the mental testing process for police officer candidates. The app digitizes
-            psychological tests, making the evaluation process more efficient, structured,
-            and easy to manage.
-          </p>
-          <div class="mt-3 flex flex-wrap">
-            <span class="tech-badge">React</span><span class="tech-badge">TypeScript</span><span class="tech-badge">Redux</span><span class="tech-badge">Bootstrap</span>
-          </div>
-        </div>
+      </div>
 
-        <div class="portfolio-card mb-4 rounded-lg bg-white p-5 shadow">
-          <img
-                  src="dist/project/agan-kipa.png"
-                  alt="lini-store"
-                  class="mb-5 w-full rounded-lg"
-          />
-          <h3 class="mb-3 text-2xl font-semibold text-dark">
-            Agan Kipa
-          </h3>
-          <p class="text-justify text-base text-secondary">
-            Agan Kipa is a reporting dashboard application built to support UMKM (small and medium businesses) using a Point of Sale system.
-            The app provides comprehensive sales reports, transaction summaries, and business performance insights in a
-            clear and easy-to-understand dashboard.
-          </p>
-          <div class="mt-3">
-            <span>Link:</span>
-            <a
-                    href="https://pos.kipa.id/login"
-                    target="_blank"
-                    rel="noreferrer"
-                    class="text-primary"
-            >https://pos.kipa.id</a
-            >
-          </div>
+      <div class="portfolio-card reveal rounded-2xl bg-[#FAF6F2] p-6 dark:bg-white/5">
+        <img src="dist/project/sobat-tani.png" alt="Sobat Tani App" class="mb-4 aspect-video w-full rounded-xl object-cover" />
+        <h3 class="mb-3 text-lg font-semibold text-dark dark:text-white">Sobat Tani App</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-300">
+          An app that helps farmers meet their farming needs. Farmers can also consult with agronomists to get the best harvest results.
+        </p>
+        <div class="mt-4 flex flex-wrap">
+          <span class="tech-badge">React Router</span><span class="tech-badge">Chakra UI</span><span class="tech-badge">PWA</span><span class="tech-badge">Capacitor</span>
+        </div>
+      </div>
 
-          <div class="mt-3 flex flex-wrap">
-            <span class="tech-badge">React</span><span class="tech-badge">JavaScript</span><span class="tech-badge">Reactstrap</span><span class="tech-badge">Redux</span>
-          </div>
+      <div class="portfolio-card reveal rounded-2xl bg-[#FAF6F2] p-6 dark:bg-white/5">
+        <img src="dist/project/matsanela.png" alt="Presensi Matsanela MTs Negeri 1 Lamongan" class="mb-4 aspect-video w-full rounded-xl object-cover" />
+        <h3 class="mb-3 text-lg font-semibold text-dark dark:text-white">Presensi Matsanela MTs Negeri 1 Lamongan</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-300">
+          An attendance management system for MTs Negeri 1 Lamongan. Handles daily attendance via fingerprint devices, as well as activity-based attendance through QR code scanning.
+        </p>
+        <div class="mt-4 flex flex-wrap">
+          <span class="tech-badge">React</span><span class="tech-badge">Ant Design</span><span class="tech-badge">Tailwind CSS</span><span class="tech-badge">Vite</span>
         </div>
+      </div>
 
-        <div class="portfolio-card mb-4 rounded-lg bg-white p-5 shadow">
-          <img
-                  src="dist/project/vibe-landing.png"
-                  alt="vibe-landing"
-                  class="mb-5 w-full rounded-lg"
-          />
-          <h3 class="mb-3 text-2xl font-semibold text-dark">
-            Vibe Landing
-          </h3>
-          <p class="text-justify text-base text-secondary">
-            Vibe Landing is a personal dashboard where pre-built components within the dashboard can be dragged and rearranged.
-          </p>
-          <div class="mt-3 flex flex-wrap">
-            <span class="tech-badge">React</span><span class="tech-badge">TypeScript</span><span class="tech-badge">Tailwind CSS</span><span class="tech-badge">Vite</span>
-          </div>
+      <div class="portfolio-card reveal rounded-2xl bg-[#FAF6F2] p-6 dark:bg-white/5">
+        <img src="dist/project/wms.png" alt="Kelola WMS" class="mb-4 aspect-video w-full rounded-xl object-cover" />
+        <h3 class="mb-3 text-lg font-semibold text-dark dark:text-white">Kelola WMS</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-300">
+          An app that provides order fulfillment and product management services, integrated with various marketplaces.
+        </p>
+        <div class="mt-4 flex flex-wrap">
+          <span class="tech-badge">Angular</span><span class="tech-badge">TypeScript</span><span class="tech-badge">Material Design</span><span class="tech-badge">Tailwind CSS</span>
         </div>
-        <div class="portfolio-card mb-4 rounded-lg bg-white p-5 shadow">
-          <img
-                  src="dist/project/tracking-app-v2.png"
-                  alt="vibe-landing"
-                  class="mb-5 w-full rounded-lg"
-          />
-          <div class="mt-3">
-            <span>Link: </span>
-            <a
-                    href="https://material.kelola.id/"
-                    target="_blank"
-                    rel="noreferrer"
-                    class="text-primary"
-            >https://material.kelola.id/</a
-            >
-          </div>
-          
-          <h3 class="mb-3 text-2xl font-semibold text-dark">
-            Kelola Tracking App V2
-          </h3>
-          <p class="text-justify text-base text-secondary">
-            Kelola Tracking App V2 is the next iteration of Kelola Tracking App V1, carrying the same core purpose of tracking goods delivery and recording received items, now rebuilt with React, Tailwind CSS, and Chakra UI, wrapped in a WebView for a smoother, app-like experience.
-          </p>
-          <div class="mt-3 flex flex-wrap">
-            <span class="tech-badge">React</span><span class="tech-badge">Tailwind CSS</span><span class="tech-badge">Chakra UI</span><span class="tech-badge">WebView</span>
-          </div>
-        </div>
+        <a href="https://app.kelola.id" target="_blank" rel="noreferrer" class="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline">
+          View project <span aria-hidden="true">↗</span>
+        </a>
+      </div>
 
-        <div class="portfolio-card mb-4 rounded-lg bg-white p-5 shadow">
-          <h3 class="mb-3 text-2xl font-semibold text-dark">
-            Posyhub
-          </h3>
-          <p class="text-justify text-base text-secondary">
-            PosyHub is an application developed as part of my undergraduate thesis, designed to support Posyandu management. The app helps manage participant data, health records, and routine activities, making administrative processes more organized and efficient for community health services.
-          </p>
-          <div class="mt-3 flex flex-wrap">
-            <span class="tech-badge">Next.js</span><span class="tech-badge">TypeScript</span><span class="tech-badge">Ant Design</span>
-          </div>
+      <div class="portfolio-card reveal rounded-2xl bg-[#FAF6F2] p-6 dark:bg-white/5">
+        <img src="dist/project/agan-kipa.png" alt="Agan Kipa" class="mb-4 aspect-video w-full rounded-xl object-cover" />
+        <h3 class="mb-3 text-lg font-semibold text-dark dark:text-white">Agan Kipa</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-300">
+          A reporting dashboard supporting small businesses using a Point of Sale system. Provides sales reports, transaction summaries, and business performance insights in an easy-to-understand view.
+        </p>
+        <div class="mt-4 flex flex-wrap">
+          <span class="tech-badge">React</span><span class="tech-badge">JavaScript</span><span class="tech-badge">Reactstrap</span><span class="tech-badge">Redux</span>
         </div>
+        <a href="https://pos.kipa.id/login" target="_blank" rel="noreferrer" class="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline">
+          View project <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <div class="portfolio-card reveal rounded-2xl bg-[#FAF6F2] p-6 dark:bg-white/5">
+        <img src="dist/project/vibe-landing.png" alt="Vibe Landing" class="mb-4 aspect-video w-full rounded-xl object-cover" />
+        <h3 class="mb-3 text-lg font-semibold text-dark dark:text-white">Vibe Landing</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-300">
+          A personal dashboard where pre-built components can be dragged and rearranged.
+        </p>
+        <div class="mt-4 flex flex-wrap">
+          <span class="tech-badge">React</span><span class="tech-badge">TypeScript</span><span class="tech-badge">Tailwind CSS</span><span class="tech-badge">Vite</span>
+        </div>
+      </div>
+
+      <div class="portfolio-card reveal rounded-2xl bg-[#FAF6F2] p-6 dark:bg-white/5">
+        <img src="dist/project/tracking-app-v2.png" alt="Kelola Tracking App V2" class="mb-4 aspect-video w-full rounded-xl object-cover" />
+        <h3 class="mb-3 text-lg font-semibold text-dark dark:text-white">Kelola Tracking App V2</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-300">
+          A further iteration of Kelola Tracking App V1 with the same goal, now rebuilt using React, Tailwind CSS, and Chakra UI, wrapped in a WebView for a smoother experience.
+        </p>
+        <div class="mt-4 flex flex-wrap">
+          <span class="tech-badge">React</span><span class="tech-badge">Tailwind CSS</span><span class="tech-badge">Chakra UI</span><span class="tech-badge">WebView</span>
+        </div>
+        <a href="https://material.kelola.id/" target="_blank" rel="noreferrer" class="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline">
+          View project <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <div class="portfolio-card reveal rounded-2xl bg-[#FAF6F2] p-6 dark:bg-white/5">
+        <img src="dist/project/nms-bts.png" alt="NMS BTS" class="mb-4 aspect-video w-full rounded-xl object-cover" />
+        <h3 class="mb-3 text-lg font-semibold text-dark dark:text-white">NMS BTS</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-300">
+          A platform telecom operators use to remotely monitor, configure, and maintain cell towers. It ensures maximum uptime by tracking infrastructure like power levels, temperature, and signal strength, and sends automated alerts before outages occur.
+        </p>
+        <div class="mt-4 flex flex-wrap">
+          <span class="tech-badge">Vue</span><span class="tech-badge">Nuxt</span><span class="tech-badge">Vuetify</span><span class="tech-badge">Vuex</span>
+        </div>
+      </div>
+
+      <div class="portfolio-card reveal rounded-2xl bg-[#FAF6F2] p-6 dark:bg-white/5">
+        <img src="dist/project/nms-bts.png" alt="NMS BTS Migration" class="mb-4 aspect-video w-full rounded-xl object-cover" />
+        <h3 class="mb-3 text-lg font-semibold text-dark dark:text-white">NMS BTS Migration</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-300">
+          A full rewrite of the NMS BTS platform, migrated from Nuxt 2 and Vue 2 to Nuxt and Vue 3. Modernizing the codebase for better performance, TypeScript support, and easier long-term maintenance while keeping feature parity with the original system.
+        </p>
+        <div class="mt-4 flex flex-wrap">
+          <span class="tech-badge">Vue 3</span><span class="tech-badge">Nuxt 3</span><span class="tech-badge">Vuetify 3</span><span class="tech-badge">Pinia</span>
+        </div>
+      </div>
+
+      <div class="portfolio-card reveal rounded-2xl bg-[#FAF6F2] p-6 dark:bg-white/5">
+        <h3 class="mb-3 text-lg font-semibold text-dark dark:text-white">Posyhub</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-300">
+          A Posyandu (community health post) management app — helps manage participant data, health records, and routine activities for tidier administration.
+        </p>
+        <div class="mt-4 flex flex-wrap">
+          <span class="tech-badge">Next.js</span><span class="tech-badge">TypeScript</span><span class="tech-badge">Ant Design</span>
+        </div>
+      </div>
+
+      <div class="portfolio-card reveal rounded-2xl bg-[#FAF6F2] p-6 dark:bg-white/5">
+        <h3 class="mb-3 text-lg font-semibold text-dark dark:text-white">Web Property & Sales System LIPPO HOMES</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-300">
+          A web app for displaying and managing all unit purchase data. Helps the sales team facilitate unit and cluster purchases with clear data visibility and automatic document generation.
+        </p>
+        <div class="mt-4 flex flex-wrap">
+          <span class="tech-badge">AngularJS</span>
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
 <!-- Portfolio Section End -->
 
-<!-- Programming Skills Section Start -->
-<section
-        id="skill"
-        class="target-element bg-[#FBF0F4] py-32 dark:bg-[#3A2530]"
->
-  <div class="container">
-    <div class="w-full px-4">
-      <div class="mx-w-xl mx-auto mb-10 text-center">
-        <div class="mx-w-xl mx-auto mb-16 text-center">
-          <h2
-                  class="section-title mb-4 text-3xl font-bold text-dark dark:text-white sm:text-4xl lg:text-5xl"
-          >
-            Skills
-          </h2>
+<!-- Experience Section Start -->
+<section id="experience" class="target-element bg-[#FAF6F2] py-20 dark:bg-white/5">
+  <div class="container px-4">
+    <div class="mb-10 reveal flex gap-4">
+      <span class="w-1 shrink-0 rounded-full bg-primary"></span>
+      <div>
+        <span class="eyebrow-label">Job Experience</span>
+        <h2 class="mt-1 text-2xl font-bold text-dark dark:text-white sm:text-3xl">
+          Work Experience
+        </h2>
+      </div>
+    </div>
+
+    <div class="flex flex-col gap-10">
+
+      <div class="timeline-entry reveal">
+        <div class="lg:w-48 shrink-0">
+          <span class="text-xs font-semibold tracking-widest text-primary">01 / 06</span>
+          <div class="mt-2 text-3xl font-bold text-dark dark:text-white">2026</div>
+          <div class="mt-3">
+            <div class="text-sm font-bold text-dark dark:text-white">Bangunindo</div>
+            <div class="text-xs text-slate-500 dark:text-slate-400">Fulltime Frontend Developer</div>
+          </div>
+          <span class="mt-4 block h-0.5 w-16 bg-primary"></span>
+        </div>
+        <div class="flex-1">
+          <div class="mb-1 flex flex-wrap items-center gap-2">
+            <h3 class="text-lg font-bold text-dark dark:text-white">Bangunindo</h3>
+            <span class="badge-pill">Present</span>
+          </div>
+          <p class="mb-4 text-sm text-slate-500 dark:text-slate-400">Fulltime Frontend Developer · Jakarta, Indonesia · Feb 2026 — Present</p>
+          <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300">
+            <li class="flex gap-2"><span class="text-primary">—</span><span>Improved performance and fixed bugs in the NMS BTS application to keep it running smoothly and reliably using Vue.</span></li>
+            <li class="flex gap-2"><span class="text-primary">—</span><span>Built new features based on client briefs and adjusted designs whenever client requirements changed.</span></li>
+            <li class="flex gap-2"><span class="text-primary">—</span><span>Migrated key features from Nuxt 2 to Nuxt 3 for better performance and easier maintenance.</span></li>
+          </ul>
         </div>
       </div>
-      <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-4 w-full">
-        <div class="skill-card">
-          <img src="dist/image/skills/html5.svg" class="w-14 h-14 object-contain" alt="HTML5" />
-          <span class="text-sm font-medium text-dark dark:text-white">HTML5</span>
+
+      <div class="timeline-entry reveal">
+        <div class="lg:w-48 shrink-0">
+          <span class="text-xs font-semibold tracking-widest text-primary">02 / 06</span>
+          <div class="mt-2 text-3xl font-bold text-dark dark:text-white">2022</div>
+          <div class="mt-3">
+            <div class="text-sm font-bold text-dark dark:text-white">SURGE</div>
+            <div class="text-xs text-slate-500 dark:text-slate-400">Fulltime Frontend Developer</div>
+          </div>
+          <span class="mt-4 block h-0.5 w-16 bg-primary"></span>
         </div>
-        <div class="skill-card">
-          <img src="dist/image/skills/css3.svg" class="w-14 h-14 object-contain" alt="CSS3" />
-          <span class="text-sm font-medium text-dark dark:text-white">CSS3</span>
+        <div class="flex-1">
+          <div class="mb-1 flex flex-wrap items-center gap-2">
+            <h3 class="text-lg font-bold text-dark dark:text-white">Solusi Sinergi Digital, Tbk (SURGE)</h3>
+          </div>
+          <p class="mb-4 text-sm text-slate-500 dark:text-slate-400">Fulltime Frontend Developer · Sep 2022 — Jan 2026</p>
+          <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300">
+            <li class="flex gap-2"><span class="text-primary">—</span><span>Built and developed in-house products such as Lini Store, Lini Mitra, Kelola SaaS v2, Sobat Tani, and Kelola Tracking App using ReactJS.</span></li>
+            <li class="flex gap-2"><span class="text-primary">—</span><span>Maintained and improved Kelola WMS &amp; Kelola SaaS v1 with AngularJS, focusing on bug fixes, refactoring, and system enhancements.</span></li>
+            <li class="flex gap-2"><span class="text-primary">—</span><span>Collaborated closely with the UI/UX team to translate designs into functional, responsive web applications.</span></li>
+          </ul>
         </div>
-        <div class="skill-card">
-          <img src="dist/image/skills/js.svg" class="w-14 h-14 object-contain" alt="JavaScript" />
-          <span class="text-sm font-medium text-dark dark:text-white">JavaScript</span>
+      </div>
+
+      <div class="timeline-entry reveal">
+        <div class="lg:w-48 shrink-0">
+          <span class="text-xs font-semibold tracking-widest text-primary">03 / 06</span>
+          <div class="mt-2 text-3xl font-bold text-dark dark:text-white">2020</div>
+          <div class="mt-3">
+            <div class="text-sm font-bold text-dark dark:text-white">Kipa Indonesia</div>
+            <div class="text-xs text-slate-500 dark:text-slate-400">Fulltime Frontend Developer</div>
+          </div>
+          <span class="mt-4 block h-0.5 w-16 bg-primary"></span>
         </div>
-        <div class="skill-card">
-          <img src="dist/image/skills/typescript.svg" class="w-14 h-14 object-contain" alt="TypeScript" />
-          <span class="text-sm font-medium text-dark dark:text-white">TypeScript</span>
+        <div class="flex-1">
+          <div class="mb-1">
+            <h3 class="text-lg font-bold text-dark dark:text-white">PT Kipa Indonesia</h3>
+          </div>
+          <p class="mb-4 text-sm text-slate-500 dark:text-slate-400">Fulltime Frontend Developer · Jul 2020 — Aug 2022</p>
+          <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300">
+            <li class="flex gap-2"><span class="text-primary">—</span><span>Developed core platforms Kipa POS, Kipa Superadmin, and Kipa Catalog using ReactJS.</span></li>
+            <li class="flex gap-2"><span class="text-primary">—</span><span>Improved app performance and speed over previous versions for a better user experience.</span></li>
+            <li class="flex gap-2"><span class="text-primary">—</span><span>Responsible for thorough code reviews and bug fixes to maintain system reliability.</span></li>
+          </ul>
         </div>
-        <div class="skill-card">
-          <img src="dist/image/skills/react.svg" class="w-14 h-14 object-contain" alt="React" />
-          <span class="text-sm font-medium text-dark dark:text-white">React</span>
+      </div>
+
+      <div class="timeline-entry reveal">
+        <div class="lg:w-48 shrink-0">
+          <span class="text-xs font-semibold tracking-widest text-primary">04 / 06</span>
+          <div class="mt-2 text-3xl font-bold text-dark dark:text-white">2022</div>
+          <div class="mt-3">
+            <div class="text-sm font-bold text-dark dark:text-white">Polri</div>
+            <div class="text-xs text-slate-500 dark:text-slate-400">Freelance Frontend Developer</div>
+          </div>
+          <span class="mt-4 block h-0.5 w-16 bg-primary"></span>
         </div>
-        <div class="skill-card">
-          <img src="dist/image/skills/next-js.svg" class="w-14 h-14 object-contain" alt="Next.js" />
-          <span class="text-sm font-medium text-dark dark:text-white">Next.js</span>
+        <div class="flex-1">
+          <div class="mb-1">
+            <h3 class="text-lg font-bold text-dark dark:text-white">Indonesian National Police</h3>
+          </div>
+          <p class="mb-4 text-sm text-slate-500 dark:text-slate-400">Freelance Frontend Developer · Jan 2022 — Mar 2022</p>
+          <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300">
+            <li class="flex gap-2"><span class="text-primary">—</span><span>Designed and built a digital psychological test and admin dashboard using NextJS.</span></li>
+            <li class="flex gap-2"><span class="text-primary">—</span><span>Developed new features based on evolving client requirements and optimized the system for high data traffic during testing periods.</span></li>
+          </ul>
         </div>
-        <div class="skill-card">
-          <img src="dist/image/skills/tailwindcss.svg" class="w-14 h-14 object-contain" alt="Tailwind CSS" />
-          <span class="text-sm font-medium text-dark dark:text-white">Tailwind</span>
+      </div>
+
+      <div class="timeline-entry reveal">
+        <div class="lg:w-48 shrink-0">
+          <span class="text-xs font-semibold tracking-widest text-primary">05 / 06</span>
+          <div class="mt-2 text-3xl font-bold text-dark dark:text-white">2019</div>
+          <div class="mt-3">
+            <div class="text-sm font-bold text-dark dark:text-white">Visionet</div>
+            <div class="text-xs text-slate-500 dark:text-slate-400">Fulltime Frontend Developer</div>
+          </div>
+          <span class="mt-4 block h-0.5 w-16 bg-primary"></span>
         </div>
-        <div class="skill-card">
-          <img src="dist/image/skills/bootstrap.svg" class="w-14 h-14 object-contain" alt="Bootstrap" />
-          <span class="text-sm font-medium text-dark dark:text-white">Bootstrap</span>
+        <div class="flex-1">
+          <div class="mb-1">
+            <h3 class="text-lg font-bold text-dark dark:text-white">PT Visionet Data International</h3>
+          </div>
+          <p class="mb-4 text-sm text-slate-500 dark:text-slate-400">Jun 2019 — Jun 2020</p>
+          <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300">
+            <li class="flex gap-2"><span class="text-primary">—</span><span>Developed new features for the property management systems Engine 3 Property, Infinity 8 Property, and Green Cocoland using AngularJS.</span></li>
+            <li class="flex gap-2"><span class="text-primary">—</span><span>Applied SCRUM methodology and provided technical mentorship for new developers.</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-entry reveal">
+        <div class="lg:w-48 shrink-0">
+          <span class="text-xs font-semibold tracking-widest text-primary">06 / 06</span>
+          <div class="mt-2 text-3xl font-bold text-dark dark:text-white">2018</div>
+          <div class="mt-3">
+            <div class="text-sm font-bold text-dark dark:text-white">Aku Peduli Indonesia</div>
+            <div class="text-xs text-slate-500 dark:text-slate-400">Internship Web Developer & QA</div>
+          </div>
+          <span class="mt-4 block h-0.5 w-16 bg-primary"></span>
+        </div>
+        <div class="flex-1">
+          <div class="mb-1">
+            <h3 class="text-lg font-bold text-dark dark:text-white">PT Aku Peduli Indonesia</h3>
+          </div>
+          <p class="mb-4 text-sm text-slate-500 dark:text-slate-400">Jul 2018 — Sep 2018</p>
+          <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300">
+            <li class="flex gap-2"><span class="text-primary">—</span><span>Designed and built the REMA profile website using ReactJS.</span></li>
+            <li class="flex gap-2"><span class="text-primary">—</span><span>Collaborated with the QA Lead on thorough application testing.</span></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- Experience Section end -->
+
+<!-- Capabilities Section Start -->
+<section
+        id="capabilities"
+        class="target-element bg-white py-20 dark:bg-dark"
+>
+  <div class="container px-4">
+    <div class="mb-10 reveal flex gap-4">
+      <span class="w-1 shrink-0 rounded-full bg-primary"></span>
+      <div>
+        <span class="eyebrow-label">Capabilities</span>
+        <h2 class="mt-1 text-2xl font-bold text-dark dark:text-white sm:text-3xl">
+          Skills
+        </h2>
+      </div>
+    </div>
+
+    <div class="flex flex-col divide-y divide-slate-200 dark:divide-white/10">
+      <div class="flex flex-col gap-4 py-6 sm:flex-row sm:items-center sm:gap-10 reveal">
+        <h3 class="w-full shrink-0 text-sm font-bold text-dark dark:text-white sm:w-48">Languages &amp; Frameworks</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="tech-badge">HTML5</span>
+          <span class="tech-badge">CSS3</span>
+          <span class="tech-badge">JavaScript</span>
+          <span class="tech-badge">TypeScript</span>
+          <span class="tech-badge">React</span>
+          <span class="tech-badge">Next.js</span>
+          <span class="tech-badge">Angular</span>
+          <span class="tech-badge">Vue</span>
+        </div>
+      </div>
+      <div class="flex flex-col gap-4 py-6 sm:flex-row sm:items-center sm:gap-10 reveal">
+        <h3 class="w-full shrink-0 text-sm font-bold text-dark dark:text-white sm:w-48">Styling & Tools</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="tech-badge">Tailwind CSS</span>
+          <span class="tech-badge">Bootstrap</span>
+          <span class="tech-badge">UNO CSS</span>
+          <span class="tech-badge">Redux</span>
+          <span class="tech-badge">Git</span>
+          <span class="tech-badge">Claude</span>
         </div>
       </div>
     </div>
   </div>
 </section>
-<section id="footer" class="target-element bg-dark pt-32 pb-16">
-  <div class="container">
-    <div class="flex flex-wrap">
-      <div class="mb-12 w-full px-4 text-slate-300 md:w-1/3">
-        <h3 class="mb-3 text-xl text-white font-bold">Contact Me</h3>
-        <p class="mb-2 text-sm lg:text-base">sada62510@gmail.com</p>
-        <a
-                href="https://api.whatsapp.com/send?phone=6283119945183"
-                class="mb-3 text-sm text-white lg:text-base"
-        >083119945183</a
-        >
-        <p class="mb-2 mt-1 text-sm lg:text-base">Malang, East Java</p>
-      </div>
+<!-- Capabilities Section End -->
 
-      <div class="mb-12 w-full px-4 text-slate-300 md:w-1/3">
-        <h1 class="mb-3 text-xl font-bold text-white">Quick Link</h1>
-        <a
-                href="#"
-                class="mb-2 block text-sm hover:text-primary lg:text-base"
-        >Home</a
-        >
-        <a
-                href="#experience"
-                class="mb-2 block text-sm hover:text-primary lg:text-base"
-        >Experience</a
-        >
-        <a
-                href="#portfolio"
-                class="mb-2 block text-sm hover:text-primary lg:text-base"
-        >Portfolio</a
-        >
-        <a
-                href="#skill"
-                class="mb-2 block text-sm hover:text-primary lg:text-base"
-        >Skills</a
-        >
-      </div>
-      <div class="mb-12 w-full px-4 text-slate-300 md:w-1/3">
-        <h1 class="mb-3 text-xl font-bold text-white">Download CV</h1>
-        <img class="w-[120px]" src="dist/image/cv.png" alt="cv" />
+<!-- Education Section Start -->
+<section
+        id="education"
+        class="target-element bg-white py-20 dark:bg-dark"
+>
+  <div class="container px-4">
+    <div class="mb-10 reveal flex gap-4">
+      <span class="w-1 shrink-0 rounded-full bg-primary"></span>
+      <div>
+        <span class="eyebrow-label">Education</span>
+        <h2 class="mt-1 text-2xl font-bold text-dark dark:text-white sm:text-3xl">
+          Academic Background
+        </h2>
       </div>
     </div>
-    <div class="border-t border-slate-700 pt-10">
-      <p class="mt-5 text-center text-xs text-slate-300 md:text-sm">
-        Made with love by
-        <a
-                href="https://github.com/sada32"
-                target="_blank"
-                class="text-primary hover:opacity-80"
-        >Sada</a
-        >
-        using Tailwind CSS
-      </p>
+
+    <div class="flex flex-col gap-2 border-b border-slate-200 pb-6 sm:flex-row sm:items-center sm:gap-10 dark:border-white/10 reveal">
+      <span class="w-full shrink-0 text-sm text-slate-500 dark:text-slate-400 sm:w-48">2020 - 2024</span>
+      <div>
+        <h3 class="text-base font-bold text-dark dark:text-white">B.S. in Information Systems</h3>
+        <p class="text-sm text-slate-500 dark:text-slate-400">Binus University — Malang, East Java</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Education Section End -->
+
+<section id="footer" class="target-element bg-dark pt-24 pb-10">
+  <div class="container px-4">
+    <span class="eyebrow-label">Contact</span>
+    <h2 class="mt-2 mb-10 max-w-xl text-2xl font-bold text-white sm:text-3xl reveal">
+      Let&#39;s collaborate on the next project.
+    </h2>
+
+    <div class="mb-12 flex flex-col flex-wrap gap-6 text-sm text-slate-300 sm:flex-row sm:items-center sm:gap-10">
+      <a href="mailto:sada62510@gmail.com" class="flex items-center gap-2 hover:text-primary transition-colors">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-4 w-4"><path stroke-linecap="round" stroke-linejoin="round" d="M3 7l9 6 9-6M5 19h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2Z"/></svg>
+        sada62510@gmail.com
+      </a>
+      <a href="https://api.whatsapp.com/send?phone=6283119945183" class="flex items-center gap-2 hover:text-primary transition-colors">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-4 w-4"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 0 1 2-2h3l2 5-2 1a11 11 0 0 0 5 5l1-2 5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 5Z"/></svg>
+        0831 1994 5183
+      </a>
+      <span class="flex items-center gap-2">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-4 w-4"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Malang, East Java
+      </span>
+      <div class="flex items-center gap-5 sm:ml-auto">
+        <a href="https://www.linkedin.com/in/sada-sada-40446219a/" target="_blank" rel="noreferrer nofollow" class="font-medium text-white hover:text-primary transition-colors">LinkedIn</a>
+        <a href="https://www.instagram.com/sadaa29/" target="_blank" rel="noreferrer nofollow" class="font-medium text-white hover:text-primary transition-colors">Instagram</a>
+        <a href="https://github.com/sada32" target="_blank" rel="noreferrer nofollow" class="font-medium text-white hover:text-primary transition-colors">GitHub</a>
+      </div>
+    </div>
+
+    <div class="flex flex-col items-center justify-between gap-3 border-t border-slate-700 pt-6 text-xs text-slate-400 sm:flex-row sm:text-sm">
+      <p>© 2026 Sada. All rights reserved.</p>
+      <a href="#hero" class="flex items-center gap-1 hover:text-primary transition-colors">
+        Back to top <span aria-hidden="true">↑</span>
+      </a>
     </div>
   </div>
 </section>
